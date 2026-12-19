@@ -16,8 +16,8 @@ Imágenes: stories/frases/MFR_frase_NN.png (usar URL raw con el SHA del commit).
 | 9 | MFR_frase_17.png | 2027-01-05 | programada |
 | 10 | MFR_frase_10.png | 2027-01-08 | programada |
 | 11 | MFR_frase_03.png | 2027-01-12 | programada |
-| 12 | MFR_frase_23.png | 2027-01-15 | pendiente |
-| 13 | MFR_frase_13.png | 2027-01-19 | pendiente |
+| 12 | MFR_frase_23.png | 2027-01-15 | programada |
+| 13 | MFR_frase_13.png | 2027-01-19 | programada |
 | 14 | MFR_frase_18.png | 2027-01-22 | pendiente |
 | 15 | MFR_frase_04.png | 2027-01-26 | pendiente |
 | 16 | MFR_frase_24.png | 2027-01-29 | pendiente |
